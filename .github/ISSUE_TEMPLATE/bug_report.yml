@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a reproducible problem in gameplay, UI, build, or project setup.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug report.
+
+        Please make sure you checked existing issues first and include enough detail for someone else to reproduce the problem.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Tell us where the bug happened.
+      placeholder: iPhone 15 simulator on iOS 18.0, Xcode 16.x
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: Revision
+      description: Which commit, branch, or release did you test?
+      placeholder: main at abc1234
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest set of steps that reproduces the bug.
+      placeholder: |
+        1. Launch the app
+        2. Start a run
+        3. Tap rapidly near the first pipe
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: The bird should pass the pipe cleanly without clipping.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: The bird collides with an invisible edge and the run ends.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots, video, or logs
+      description: Paste anything that helps us diagnose the issue.
+      placeholder: Attach screenshots, screen recordings, console output, or crash logs here.
+    validations:
+      required: false
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      placeholder: Anything else that might matter, including whether the issue is intermittent.
+    validations:
+      required: false

@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an improvement to gameplay, UX, tooling, or project documentation.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        Please explain the problem you are trying to solve, not just the solution you have in mind.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What is missing, frustrating, or unclear today?
+      placeholder: It is hard to tune gameplay values without rebuilding and retesting manually.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: Add a debug-only tuning panel for pipe gap, gravity, and scroll speed.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: We could also expose constants in a single config file, but that still requires rebuilding.
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: Extra context
+      description: Share screenshots, references, or constraints that would help shape the feature.
+      placeholder: This should stay compatible with iPhone and iPad and should not add network services.
+    validations:
+      required: false

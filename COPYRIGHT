@@ -1,0 +1,24 @@
+Flappy Bird copyright and provenance notice
+==========================================
+
+This repository is an unofficial, derivative Flappy Bird clone.
+
+Known authors and maintainers referenced in the repository history and source headers include:
+
+- Brandon Plank
+- Thatcher Clough
+- Bora Yarkin and contributors to this fork
+
+Project-level licensing:
+
+- Unless a file or embedded notice says otherwise, contributions distributed from this repository are intended to be licensed under GPL-3.0-only. See LICENSE.
+- This repository also contains derivative and third-party material. Existing notices, attribution lines, and embedded license headers remain in effect for the material they cover.
+
+Third-party component notes:
+
+- `Flappy Bird/Support/Then.swift` retains its MIT license header and attribution to Suyeol Jeon.
+
+Rights and marks:
+
+- Original code, artwork, audio, fonts, names, logos, and trademarks may remain subject to the rights of their respective owners.
+- No claim of endorsement by any upstream project or trademark holder is made by this repository.

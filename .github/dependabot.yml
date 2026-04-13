@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # GitHub documents Swift support for Dependabot around declarative manifests.
+  # This repository currently declares package dependencies inside the Xcode
+  # project file, so GitHub Actions updates are the only dependable automated
+  # updates configured here for now.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
